@@ -12,7 +12,7 @@ Open http://localhost:8000.
 
 ## Add content
 
-Add an entry (`n`, `icon`, `category`, `title`, `text`) to `ITEMS` in [js/data.js](js/data.js). New categories appear as filters automatically, in the order they first appear in the list. Give each new category an emoji in `CATEGORY_ICONS`.
+Add an entry (`icon`, `category`, `title`, `text`) to `ITEMS` in [js/data.js](js/data.js). Cards are numbered and counted automatically from their position in the list. New categories appear as filters automatically, in the order they first appear in the list. Give each new category an emoji in `CATEGORY_ICONS`.
 
 ## Deploy
 

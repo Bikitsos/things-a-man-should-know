@@ -1,5 +1,6 @@
 const filters = document.getElementById("filters");
 const cards = document.getElementById("cards");
+const count = document.getElementById("count");
 const themeToggle = document.getElementById("theme-toggle");
 const categories = ["All", ...new Set(ITEMS.map((i) => i.category))];
 let active = "All";
@@ -27,6 +28,9 @@ function render() {
   }));
 
   const visible = ITEMS.filter((i) => active === "All" || i.category === active);
+  count.textContent = active === "All"
+    ? `${ITEMS.length} things a man should know`
+    : `${visible.length} of ${ITEMS.length} things`;
   cards.replaceChildren(...visible.map((item) => {
     const card = document.createElement("article");
     card.className = "card";
