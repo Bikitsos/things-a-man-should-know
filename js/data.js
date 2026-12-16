@@ -40,11 +40,7 @@ const ITEMS = [
   { n: "18", icon: "🗺️", category: "Outdoors & Knots", title: "Read a map", text: "Navigate using a physical map without relying on GPS." },
   { n: "19", icon: "🧭", category: "Outdoors & Knots", title: "Find north without a compass", text: "Orient yourself using natural landmarks or the sun." },
   { n: "20", icon: "🏕️", category: "Outdoors & Knots", title: "Start and tend a campfire", text: "Build a proper fire structure and keep it burning safely." },
-  { n: "24", icon: "🪢", category: "Outdoors & Knots", title: "Knot: Bowline", text: "Creates a secure loop that will not slip under load." },
-  { n: "25", icon: "🪢", category: "Outdoors & Knots", title: "Knot: Alpine Butterfly Loop", text: "Isolates a damaged section of rope or creates a secure mid-line loop." },
-  { n: "26", icon: "🪢", category: "Outdoors & Knots", title: "Knot: Sheet Bend", text: "Joins two ropes of different thicknesses together securely." },
-  { n: "27", icon: "⛺", category: "Outdoors & Knots", title: "Knot: Taut-Line Hitch", text: "Creates an adjustable loop that holds tight under tension, ideal for tent guy-lines." },
-  { n: "28", icon: "🚚", category: "Outdoors & Knots", title: "Knot: Trucker's Hitch", text: "Provides mechanical leverage to cinch down heavy cargo tightly." },
+  { n: "24", icon: "🪢", category: "Outdoors & Knots", title: "Tie some basic knots", text: "Know how to tie a few basic knots for securing loads, making loops and joining rope." },
 
   // Money & Personal Finance
   { n: "9", icon: "📈", category: "Money", title: "Understand compound interest", text: "Grasp how exponential growth works both for investments and against you in debt." },
