@@ -18,7 +18,7 @@ function render() {
     card.className = "card";
     const tag = document.createElement("span");
     tag.className = "tag";
-    tag.textContent = item.category;
+    tag.textContent = `#${item.n} · ${item.category}`;
     const title = document.createElement("h2");
     title.textContent = item.title;
     const text = document.createElement("p");

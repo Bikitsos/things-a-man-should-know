@@ -12,7 +12,7 @@ Open http://localhost:8000.
 
 ## Add content
 
-Add an entry to `ITEMS` in [js/data.js](js/data.js). New categories appear as filters automatically.
+Add an entry (`n`, `category`, `title`, `text`) to `ITEMS` in [js/data.js](js/data.js). New categories appear as filters automatically, in the order they first appear in the list.
 
 ## Deploy
 
