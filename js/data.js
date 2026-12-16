@@ -19,6 +19,8 @@ const ITEMS = [
   { icon: "🧵", category: "Home & Fixes", title: "Sew a button", text: "Do basic hand-stitching for emergency wardrobe repairs." },
   { icon: "👕", category: "Home & Fixes", title: "Iron a shirt", text: "Properly press clothes so they look sharp." },
   { icon: "🚿", category: "Home & Fixes", title: "Restart a water heater", text: "Know how to relight a pilot light or reset a water heater when the hot water goes out." },
+  { icon: "🔌", category: "Home & Fixes", title: "Fix an electrical plug", text: "Safely rewire or replace a damaged plug, with the power unplugged and the wires connected correctly." },
+  { icon: "🌐", category: "Home & Fixes", title: "Patch a network cable", text: "Crimp an Ethernet connector onto a cable or make a replacement patch cable when one breaks." },
 
   // Automotive & Transport
   { icon: "🔋", category: "Automotive", title: "Jump-start a dead car battery", text: "Locate the battery (including in trunks or under rear seats) and connect jumper cables in the proper order without crossing them." },
