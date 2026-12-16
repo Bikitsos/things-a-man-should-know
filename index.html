@@ -5,10 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Things a Man Should Know</title>
   <meta name="description" content="A practical guide to skills and knowledge every man should have.">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    // Set the theme before first paint to avoid a flash of the wrong one.
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.theme = saved || (dark ? "dark" : "light");
+    })();
+  </script>
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <header class="hero">
+    <button id="theme-toggle" class="theme-toggle" type="button"></button>
     <h1>Things a Man Should Know</h1>
     <p>Practical skills, simple rules, and good habits for everyday life.</p>
   </header>
